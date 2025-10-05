@@ -17,6 +17,6 @@ git add -A
 git commit -m 'deploy'
 
 # if you are deploying to https://<USERNAME>.github.io
-git push -f git@github.com:SamiMirza1/SamiMirza1.github.io.git master
+git push -f git@github.com:SamiMirza1/SamiMirza1.github.io.git main:gh-pages
 
 cd -
