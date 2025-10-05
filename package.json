@@ -1,0 +1,22 @@
+{
+  "name": "sami-portfolio",
+  "version": "1.0.0",
+  "description": "Sami Mirza Asaad - Front-End Web Developer Portfolio",
+  "main": "index.js",
+  "scripts": {
+    "docs:dev": "vuepress dev docs",
+    "docs:build": "vuepress build docs",
+    "deploy": "vuepress build docs && gh-pages -d docs/.vuepress/dist"
+  },
+  "keywords": [
+    "portfolio",
+    "vuepress",
+    "web-developer"
+  ],
+  "author": "Sami Mirza Asaad",
+  "license": "MIT",
+  "devDependencies": {
+    "vuepress": "^1.9.10",
+    "gh-pages": "^6.1.1"
+  }
+}
